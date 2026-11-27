@@ -36,7 +36,7 @@ function Upload() {
       formData.append("file", file);
 
       const response = await fetch(
-        "http://localhost:5000/api/study",
+       https://quizgen-ai-backend-8sqt.onrender.com/api/study
         {
           method: "POST",
           body: formData
